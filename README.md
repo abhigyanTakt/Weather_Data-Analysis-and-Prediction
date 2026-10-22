@@ -357,3 +357,4 @@ Made with ❤️ by <a href="https://github.com/abhigyanTakt">Abhigyan</a>
  - 10/08/2026 changes graphs outlines
  - upcoming featurs -> in ui/ux , deployment etc
  - Added many things like satellite image etc 
+ - Fixed issues that are happening after being deployed on streamlit 
