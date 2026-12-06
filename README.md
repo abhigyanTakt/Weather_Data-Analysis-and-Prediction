@@ -359,3 +359,5 @@ Made with ❤️ by <a href="https://github.com/abhigyanTakt">Abhigyan</a>
  - Added many things like satellite image etc 
  - Fixed issues that are happening after being deployed on streamlit
  - Added improved version of heatmaps
+
+ # **ON HOLD**
